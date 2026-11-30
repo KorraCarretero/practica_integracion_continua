@@ -4,3 +4,4 @@ target/
 spotbugsXml.xml
 *.class
 *.swp
+compilados

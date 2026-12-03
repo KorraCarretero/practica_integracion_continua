@@ -8,4 +8,7 @@ Por si no funciona:
         ../jdk-25/bin/java
 Para el spotbug:
 	 lib/spotbugs-4.10.5/bin/spotbugs -textui compilados
-
+Cambiar java al jdk-25
+	export JAVA_HOME="$(cd ../jdk-25 && pwd)"
+	export PATH="$JAVA_HOME/bin:$PATH"
+	java -version

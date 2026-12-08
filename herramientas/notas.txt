@@ -12,3 +12,10 @@ Cambiar java al jdk-25
 	export JAVA_HOME="$(cd ../jdk-25 && pwd)"
 	export PATH="$JAVA_HOME/bin:$PATH"
 	java -version
+Para compilar los Tests:
+../jdk-25/bin/javac -d compilados/ -cp "compilados;lib/junit-platform-console-standalone-1.14.3.jar" fuentes/com/iescastelar/tests/*.java
+Para comprobar los Tests:
+../jdk-25/bin/java -jar lib/junit-platform-console-standalone-1.14.3.jar execute --class-path compilados --select-class com.iescastelar.tests.CalculadoraTest
+
+
+

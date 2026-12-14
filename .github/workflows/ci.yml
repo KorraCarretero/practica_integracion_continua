@@ -1,7 +1,10 @@
 name: Flujo de Práctica de IC.
 
 on: push
-
+permissions:
+  contents: read
+  pages: write
+  id-token: write
 jobs:
     compilar:
       runs-on: ubuntu-latest
